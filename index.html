@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAZ-2107</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css  ">
+
+</head>
+<body>
+    <!-- <header class="py-3 mb-3 border-bottom">
+        <div class="container-fluid d-grid gap-3 align-items-center" style="grid-template-columns: 1fr 2fr;">
+          <div class="dropdown">
+            <a href="#" class="d-flex align-items-center col-lg-4 mb-2 mb-lg-0 link-dark text-decoration-none dropdown-toggle" id="dropdownNavLink" data-bs-toggle="dropdown" aria-expanded="false">
+              <svg class="bi me-2" width="40" height="32"><use xlink:href="#bootstrap"></use></svg>
+            </a>
+            <ul class="dropdown-menu text-small shadow" aria-labelledby="dropdownNavLink">
+              <li><a class="dropdown-item active" href="#" aria-current="page">Overview</a></li>
+              <li><a class="dropdown-item" href="#">Inventory</a></li>
+              <li><a class="dropdown-item" href="#">Customers</a></li>
+              <li><a class="dropdown-item" href="#">Products</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Reports</a></li>
+              <li><a class="dropdown-item" href="#">Analytics</a></li>
+            </ul>
+          </div>
+    
+          <div class="d-flex align-items-center">
+            <form class="w-100 me-3">
+              <input type="search" class="form-control" placeholder="Поиск..." aria-label="Поиск">
+            </form>
+    
+            <div class="flex-shrink-0 dropdown">
+              <a href="#" class="d-block link-dark text-decoration-none dropdown-toggle" id="dropdownUser2" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="https://github.com/mdo.png" alt="mdo" width="32" height="32" class="rounded-circle">
+              </a>
+              <ul class="dropdown-menu text-small shadow" aria-labelledby="dropdownUser2">
+                <li><a class="dropdown-item" href="#">New project...</a></li>
+                <li><a class="dropdown-item" href="#">Settings</a></li>
+                <li><a class="dropdown-item" href="#">Profile</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Sign out</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </header> -->
+
+    <header class="header">
+        <div class="container container__header">
+            <button class="btn-menu">menu</button>
+            <div class="menu">
+                <ul class="menu__list">
+                    <li class="menu__item">
+                        <a href="" class="menu__link">Личный кабинет</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="" class="menu__link"> Меню</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="" class="menu__link">Акции</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="" class="menu__link">Выход </a>
+                    </li>
+                     <li class="menu__item">
+                        <a href="" class="menu__link">Настройка</a>
+                    </li>
+                </ul>
+            </div>
+            <ul class="nav__list">
+              <li class="nav__item">
+                  >Личный кабинет
+              </li>
+              <li class="nav__item">
+                   Меню
+              </li>
+              <li class="nav__item">
+                  Акции
+              </li>
+              <li class="nav__item">
+                  Выход 
+              </li>
+               <li class="nav__item">
+                  Настройка
+              </li>
+          </ul>
+        </div>
+        <div class="theme">
+          <h3 class="there__switch">
+            Changing the topic
+          </h3>
+          <ul class="theme__list">
+            <li class="theme__item">
+          <div class="theme__dark" onclick = "choiceWhite()">
+
+          </div>
+            </li>
+
+           
+         
+            <li class="theme__item">
+              <div class="theme__white" onclick="choiceDark()">
+
+              </div>
+              
+            </li>
+
+          </ul>
+        </div>
+        <div class="burger" onclick="burgerClick()">
+          <div class="burger__line burger__line_1"></div>
+
+          <div class="burger__line burger__line_2"></div>
+          
+          <div class="burger__line burger__line_3"></div>
+        </div>
+         
+    </header>
+        <main class="main ">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat corporis vero consequuntur, voluptatum fugiat incidunt, natus iste, molestias exercitationem error et temporibus? Vel maiores laborum maxime ex eum temporibus non totam distinctio, esse perferendis minima hic id sapiente aliquam, quisquam repellat, quasi culpa optio vero rem voluptas sint. Velit, non!</p>
+            <section class="cars container">
+                <div class="card bg-black text-white" style="width: 18rem;">
+                    <div class="card-body">
+                      <h5 class="card-title">FREE cars</h5>
+                      <h6 class="card-subtitle mb-2 text-muted"></h6>
+                      <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                      <a href="#" class="card-link">Card link</a>
+                      <a href="#" class="card-link">Another link</a>
+                    </div>
+                  </div>
+            </section>
+            <div class="form-signin  m-auto" style="width: 300px;">
+
+                <form>
+                    <img class="mb-4" src="/docs/5.3/assets/brand/bootstrap-logo.svg" alt="" width="72" height="57">
+                    <h1 class="h3 mb-3 fw-normal"><ya-tr-span data-index="1-0" data-translated="true" data-source-lang="en" data-target-lang="ru" data-value="Please sign in" data-translation="Пожалуйста, войдите в систему" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Пожалуйста, войдите в систему</ya-tr-span></h1>
+                
+                    <div class="form-floating">
+                      <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                      <label for="floatingInput"><ya-tr-span data-index="2-0" data-translated="true" data-source-lang="en" data-target-lang="ru" data-value="Email address" data-translation="Эл. адрес" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Эл. адрес</ya-tr-span></label>
+                    </div>
+                    <div class="form-floating">
+                      <input type="password" class="form-control" id="floatingPassword" placeholder="Пароль">
+                      <label for="floatingPassword">Пароль</label>
+                    </div>
+                
+                    <div class="form-check text-start my-3">
+                      <input class="form-check-input" type="checkbox" value="remember-me" id="flexCheckDefault">
+                      <label class="form-check-label" for="flexCheckDefault"><ya-tr-span data-index="3-0" data-translated="true" data-source-lang="en" data-target-lang="ru" data-value=" Remember me " data-translation=" Запомнить меня " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">  Запомнить меня  </ya-tr-span></label>
+                    </div>
+                    <button class="btn btn-primary w-100 py-2" type="submit"><ya-tr-span data-index="4-0" data-translated="true" data-source-lang="en" data-target-lang="ru" data-value="Sign in" data-translation="Вход" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Вход</ya-tr-span></button>
+                    <p class="mt-5 mb-3 text-body-secondary"><ya-tr-span data-index="5-0" data-translated="true" data-source-lang="en" data-target-lang="ru" data-value="© 2017–2024" data-translation="© 2017–2024" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">© 2017–2024</ya-tr-span></p>
+                  </form>
+            </div>
+            
+            
+                <section class="product">
+                    <div class="container container__product">
+
+                        <h1 class="product__title text-info">Машина VAZ-2107</h1>
+                        <img src="img/i.webp" class="product__img">
+                        <h2 class="product__title">Описание</h2>
+                        <p class="product__text">Быстрый ответ
+                            ВАЗ-2107 — это легковой автомобиль малого класса, который выпускается Волжским автомобильным заводом с 1982 года.
+                            
+                            Кузов — седан, закрытый, несущий, четырёхдверный. Заднее стекло — с электрообогревом. На часть автомобилей устанавливаются очистители и омыватели блок-фар с электрическими приводами.
+                            
+                            Двигатель — ВАЗ-2103, бензиновый, рядный, 4-цилиндровый.
+                            
+                            Трансмиссия — 4-ступенчатая коробка передач с синхронизаторами на передачах переднего хода.
+                            
+                            Технические характеристики:
+                            
+                            максимальная скорость — 150 км/ч;
+                            
+                            время разгона до 100 км/ч — 17 с;
+                            
+                            максимально преодолеваемый подъём — 36 %;
+                            
+                            выбег с 50 км/ч — 500 м;
+                            
+                            тормозной путь с 80 км/ч — 38 м.</p>
+                        <h3 class="product__title">Цена</h3>
+                        <p class="product__price" onclick="getSell()">200000 рублей</p>
+                        <button class="product__btn" onclick="buyProduct()">Купить</button>
+                    </div>
+                </section>
+                <section class="clock">
+                    <div class="container">
+                        <div id="time"></div>
+                    </div>
+
+                </section>
+                
+                <section class="video">
+                  <video id="myVideo" autoplay muted loop>
+                    <source src="video/video1.mp4" type="video/mp4">
+                  </video>
+                  <div class="video__content">
+                    <div class="container">
+                      <div class="video__info">
+                        <h3 class="video__title">кот в сопагах</h3>
+                      <p class="video__text">Бу! Испугался? Не бойся.
+                        Я друг. Я тебя не обижу.
+                        Иди сюда, иди ко мне, сядь рядом со мной.
+                        Посмотри мне в глаза. Ты видишь меня?
+                        Я тоже тебя вижу.
+                        Давай смотреть друг на друга до тех пор, пока наши глаза не устанут.
+                        Ты не хочешь? Почему? Что-то не так?</p>
+                    </div>
+                    <botton class="video__btn">play </botton>
+                    </div>
+                  </div>
+                </section>
+                
+
+              <button class="basket" id="basket">
+    <img class="shoppoing" src="img/i (1).webp" alt="logo">
+    <span class="price">0</span>
+</button>
+                
+        </main>
+    <footer class="footer">
+
+    </footer>
+    <script src="js/script.js"></script> 
+    <script src="js/menu.js"></script>
+    <script src="js/time.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/burger.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
